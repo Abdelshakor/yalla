@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+  <rect width="520" height="360" fill="none"/>
+  <g font-family="Amiri, Georgia, serif" font-weight="700" fill="#62a9bb" opacity=".35">
+    <text x="60" y="96" font-size="86" transform="rotate(-9 60 96)">أ</text>
+    <text x="206" y="72" font-size="76" transform="rotate(10 206 72)">ب</text>
+    <text x="382" y="94" font-size="82" transform="rotate(-8 382 94)">ت</text>
+    <text x="34" y="252" font-size="96" transform="rotate(11 34 252)">ح</text>
+    <text x="276" y="218" font-size="74" transform="rotate(-13 276 218)">ع</text>
+    <text x="436" y="270" font-size="86" transform="rotate(12 436 270)">ي</text>
+  </g>
+  <g opacity=".95">
+    <path d="M214 26l7 14 16 4-12 10 2 16-14-7-15 7 3-16-12-10 16-4z" fill="#ffc957" stroke="#d39a28" stroke-width="2.5" transform="rotate(-12 214 48)"/>
+    <path d="M459 111l6 12 13 3-10 9 2 13-12-6-12 6 2-13-10-9 14-3z" fill="#ffc957" stroke="#d39a28" stroke-width="2.5" transform="rotate(18 459 130)"/>
+    <path d="M97 186l6 12 13 3-10 9 2 13-12-6-12 6 2-13-10-9 14-3z" fill="#ffc957" stroke="#d39a28" stroke-width="2.5" transform="rotate(-20 97 205)"/>
+    <path d="M260 314l6 12 13 3-10 9 2 13-12-6-12 6 2-13-10-9 14-3z" fill="#fff5ce"/>
+    <path d="M33 305l8 14 16 4-12 10 2 16-14-7-15 7 3-16-12-10 16-4z" fill="#fff5ce" transform="rotate(16 33 328)"/>
+    <path d="M341 44l8 0 5-6 0 8 6 5-8 0-5 6 0-8z" fill="#fff5ce" opacity=".95"/>
+    <path d="M140 138l9 0 6-7 0 9 7 5-9 0-5 7 0-9z" fill="#fff5ce" opacity=".95"/>
+    <path d="M40 119c-9-18 12-28 22-11 10-17 31-7 22 11-7 13-22 23-22 23S47 132 40 119z" fill="#ff7160" stroke="#d75548" stroke-width="3" transform="rotate(-14 62 123)"/>
+    <path d="M354 132c-7-14 10-23 18-9 8-14 25-5 18 9-6 11-18 19-18 19s-12-8-18-19z" fill="#ff7160" stroke="#d75548" stroke-width="3" transform="rotate(16 372 135)"/>
+    <path d="M472 38c-6-12 9-19 16-7 7-12 21-5 16 7-5 9-16 16-16 16s-11-7-16-16z" fill="#ff7160" stroke="#d75548" stroke-width="2.5" transform="rotate(-22 488 40)"/>
+  </g>
+</svg>
